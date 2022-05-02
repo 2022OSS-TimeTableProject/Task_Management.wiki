@@ -1,7 +1,7 @@
 ![](https://user-images.githubusercontent.com/103631319/166134764-d1eac454-782e-4725-af00-4286509b4364.png)
 Task Management
 
-[주제](https://github.com/2022OSS-TimeTableProject/Task_Management.wiki.git)
+[주제](https://github.com/2022OSS-TimeTableProject/Task_Management/wiki/%EC%A3%BC%EC%A0%9C)
 과제 관리해주는 프로그램 
 
 주제설명
