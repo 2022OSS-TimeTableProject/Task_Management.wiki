@@ -16,3 +16,5 @@ Task Management
 [5. 팀 소개](https://github.com/2022OSS-TimeTableProject/Task_Management/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 
 [6. 역할](https://github.com/2022OSS-TimeTableProject/Task_Management/wiki/%EC%97%AD%ED%95%A0)
+
+[7. 함수 설명 및 결과](https://github.com/2022OSS-TimeTableProject/Task_Management/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
